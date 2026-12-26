@@ -1,7 +1,7 @@
 # Derrick's Dev Blog
 
 Author: Derrick Mugisha
-Live site: ADD LINK
+Live site: https://week12-nextjs-blog.onrender.com
 Video: ADD LINK
 
 ## Run locally
