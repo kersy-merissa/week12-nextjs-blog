@@ -1,6 +1,6 @@
-# Derrick's Dev Blog
+# Kersy's Dev Blog
 
-Author: Derrick Mugisha
+Author: Kersy Merissa
 Live site: https://week12-nextjs-blog.onrender.com
 Video: ADD LINK
 
