@@ -1,26 +1,42 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-light: #5eead4;
+  --color-paper: #fbfaf7;
+  --color-ink: #1c1917;
+  --color-night: #11100f;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+.dark :focus-visible {
+  outline-color: var(--color-brand-light);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.prose pre {
+  background: #ffffff;
+  border: 1px solid #d6d3d1;
+  color: var(--color-ink);
+}
+.dark .prose pre {
+  background: #0d1117;
+  border-color: #44403c;
+  color: #e7e5e4;
+}
+.prose pre span {
+  color: var(--shiki-light);
+}
+.dark .prose pre span {
+  color: var(--shiki-dark);
 }
